@@ -1,0 +1,14 @@
+* {
+    background-color: rgb(198, 249, 219);
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.denúncia{
+    color: brown;
+    font-weight: bold;
+}
+body{
+   font-size: medium;
+    text-align: start;
+}
